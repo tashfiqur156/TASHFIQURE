@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Tashfiqure — personal portfolio, projects, skills and contact.">
+  <title>Tashfiqure — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home">TASHFIQURE<span>.</span></a>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav class="nav-links">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="header-cta" href="#contact">LET'S TALK <span>↗</span></a>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-grid"></div><div class="glow glow-a"></div><div class="glow glow-b"></div>
+    <div class="hero-inner">
+      <div class="status"><i></i> PERSONAL PORTFOLIO <b>•</b> 2026</div>
+      <p class="eyebrow">HELLO, I'M TASHFIQURE</p>
+      <h1>Curious mind.<br><span>Creative builder.</span></h1>
+      <p class="hero-copy">I’m exploring technology, learning to build for the web, and turning ideas into useful digital experiences.</p>
+      <div class="hero-buttons">
+        <a class="button button-primary" href="#work">Explore my work <span>↗</span></a>
+        <a class="button button-ghost" href="#about">More about me</a>
+      </div>
+      <div class="hero-foot"><span>BASED IN BANGLADESH</span><span>LEARNING · BUILDING · GROWING</span></div>
+    </div>
+    <a class="scroll-cue" href="#about" aria-label="Scroll to about">↓</a>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="section-label">01 / ABOUT ME</div>
+    <div class="about-copy">
+      <p class="eyebrow">A LITTLE INTRODUCTION</p>
+      <h2>Always learning.<br><em>Always creating.</em></h2>
+      <p class="body-copy">I'm Tashfiqure. I’m interested in technology, website development, and creative problem-solving. This website is my space to share what I’m learning, what I’m building, and where I want to go next.</p>
+      <a class="under-link" href="#contact">GET IN TOUCH <span>↗</span></a>
+    </div>
+    <div class="identity-card">
+      <div class="identity-orbit orbit-one"></div><div class="identity-orbit orbit-two"></div>
+      <div class="identity-monogram">T<span>.</span></div>
+      <div class="identity-caption">IDEAS INTO DIGITAL EXPERIENCES</div>
+      <div class="identity-index">TR / 017</div>
+    </div>
+  </section>
+
+  <section class="section skills" id="skills">
+    <div class="section-label">02 / MY SKILLS</div>
+    <div class="section-main">
+      <p class="eyebrow">WHAT I'M WORKING ON</p>
+      <h2>Learning by<br><em>doing.</em></h2>
+      <p class="body-copy">These are the areas I’m currently exploring. I’ll keep updating this section as I gain experience.</p>
+      <div class="skill-list">
+        <div class="skill"><span>01</span><b>HTML & CSS</b><small>WEB FOUNDATIONS</small></div>
+        <div class="skill"><span>02</span><b>JavaScript</b><small>INTERACTIVITY</small></div>
+        <div class="skill"><span>03</span><b>Python</b><small>PROGRAMMING</small></div>
+        <div class="skill"><span>04</span><b>Creative Problem Solving</b><small>CONTINUOUS LEARNING</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="work-section" id="work">
+    <div class="section-label">03 / SELECTED PROJECTS</div>
+    <div class="work-head">
+      <div><p class="eyebrow">A FEW THINGS I'VE MADE</p><h2>Ideas in<br><em>progress.</em></h2></div>
+      <p class="body-copy">A growing collection of experiments and projects. More work will appear here over time.</p>
+    </div>
+    <div class="project-grid">
+      <article class="project-card">
+        <div class="project-visual visual-one"><span>01</span><b>PERSONAL<br>SPACE</b><i>✳</i></div>
+        <div class="project-meta"><span>PORTFOLIO / WEB</span><span>2026</span></div>
+        <h3>Personal Website</h3><p>A digital home for my introduction, skills, and projects.</p>
+      </article>
+      <article class="project-card">
+        <div class="project-visual visual-two"><span>02</span><b>BUILD<br>THE FUTURE</b><i>⌘</i></div>
+        <div class="project-meta"><span>LEARNING / EXPERIMENT</span><span>IN PROGRESS</span></div>
+        <h3>Learning Lab</h3><p>A place to document small coding experiments and new ideas.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="statement">
+    <div class="statement-top"><span>TASHFIQURE / PERSONAL PORTFOLIO</span><span>04 — THE MINDSET</span></div>
+    <div class="statement-body"><p class="eyebrow">STAY CURIOUS. KEEP BUILDING.</p><h2>BREAK<br><span>THE</span><br>GRID<span class="cyan">.</span></h2><p class="statement-copy">Think differently. Learn fearlessly. Turn curiosity into something real.</p></div>
+    <div class="statement-bottom"><span>CREATIVITY</span><span>TECHNOLOGY</span><span>CONSISTENCY</span><span>GROWTH</span></div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="section-label">05 / CONTACT</div>
+    <p class="eyebrow">HAVE A QUESTION OR AN IDEA?</p>
+    <h2>Let's make<br><em>something great.</em></h2>
+    <p class="body-copy">I’d be happy to hear from you. Replace the sample email below with your real email address.</p>
+    <a class="button button-primary" href="mailto:your-email@example.com">Email me <span>↗</span></a>
+    <p class="email-note">your-email@example.com — update this in templates/index.html</p>
+  </section>
+</main>
+
+<footer><a class="brand" href="#home">TASHFIQURE<span>.</span></a><span>© 2026 · PERSONAL PORTFOLIO</span><a href="#home">BACK TO TOP ↑</a></footer>
+<script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
